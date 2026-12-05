@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paturi Praveen Kumar | Software Developer Portfolio</title>
+<meta name="description" content="Explore the portfolio of Paturi Praveen Kumar, an Information Technology student with hands-on experience in Java, Python, Spring Boot, REST APIs, backend development, and database management.">
+<meta property="og:title" content="Paturi Praveen Kumar | Software Developer Portfolio">
+<meta property="og:description" content="Explore the portfolio of Paturi Praveen Kumar, an Information Technology student with hands-on experience in Java, Python, Spring Boot, REST APIs, backend development, and database management.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="public/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@500;600;700&display=swap">
+<style>
+:root{--bg:#080B14;--bg2:#101827;--ac:#3B82F6;--ac2:#06B6D4;--tx:#F8FAFC;--tx2:#94A3B8;--bd:#263449;--glass:rgba(16,24,39,.65);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#F8FAFC;--bg2:#EEF2F8;--tx:#0F172A;--tx2:#475569;--bd:#CBD5E1;--glass:rgba(255,255,255,.75);color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.7 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.2;margin:0}
+a{color:inherit;text-decoration:none}
+.mono{font-family:'JetBrains Mono',monospace}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:88px 0;position:relative}
+.alt{background:var(--bg2)}
+.sh{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:12px}
+.sh::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--ac),var(--ac2));margin-top:12px}
+.sub{color:var(--tx2);max-width:640px;margin:0 0 36px}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));z-index:100}
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.sc{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--bd)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 1.15rem Poppins,sans-serif}.logo span{color:var(--ac)}
+.links{display:flex;gap:13px;align-items:center}
+.links a.l{position:relative;font-size:.85rem;color:var(--tx2);padding:4px 0}
+.links a.l::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--ac2);transition:width .3s}
+.links a.l:hover,.links a.l.on{color:var(--tx)}.links a.l:hover::after,.links a.l.on::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:10px;font:500 .92rem Inter,sans-serif;border:1px solid var(--bd);background:transparent;color:var(--tx);cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s;min-height:44px}
+.btn:hover{transform:translateY(-2px);border-color:var(--ac)}
+.btn.p{background:linear-gradient(135deg,var(--ac),var(--ac2));border:0;color:#fff}.btn.p:hover{box-shadow:0 8px 26px rgba(59,130,246,.4)}
+.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}.btn[aria-disabled=true]:hover{transform:none;border-color:var(--bd)}
+.ib{width:44px;height:44px;padding:0;justify-content:center}
+#burger{display:none}
+.hero{min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20%;background:radial-gradient(40% 40% at 25% 30%,rgba(59,130,246,.28),transparent 70%),radial-gradient(35% 35% at 80% 70%,rgba(6,182,212,.22),transparent 70%);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.08)}}
+.hg{position:relative;display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+.hi{color:var(--ac2);font-size:.95rem}
+.hero h1{font-size:clamp(2.2rem,6vw,3.9rem);margin:8px 0 14px}
+.grad{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{color:var(--tx2);font-size:1.05rem;margin-bottom:12px}
+.type{font-size:1.2rem;min-height:2em;color:var(--ac2)}.type::after{content:"|";animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.tag{color:var(--tx2);max-width:540px;margin:10px 0 26px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.loc{margin-top:22px;color:var(--tx2);font-size:.9rem}
+.pf{position:relative;width:min(300px,70vw);aspect-ratio:1;margin:auto;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--ac),var(--ac2));box-shadow:0 0 60px rgba(59,130,246,.45);animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.pf div{width:100%;height:100%;border-radius:50%;background:var(--bg2);display:grid;place-items:center;font:700 5rem Poppins,sans-serif}
+.pf img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 20%;display:block;background:#fff}
+.pf small{position:absolute;bottom:-30px;left:0;right:0;text-align:center;color:var(--tx2);font-size:.75rem}
+.chip{position:absolute;padding:6px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--bd);font-size:.75rem;backdrop-filter:blur(8px);animation:fl 5s ease-in-out infinite}
+.card{min-width:0;overflow-wrap:break-word;background:var(--glass);border:1px solid var(--bd);border-radius:16px;padding:24px;transition:transform .3s,border-color .3s,box-shadow .3s;backdrop-filter:blur(8px)}
+.card:hover{transform:translateY(-4px);border-color:var(--ac);box-shadow:0 10px 36px rgba(59,130,246,.18)}
+.grid{display:grid;gap:18px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.about p{color:var(--tx2);margin:0 0 14px}.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+.hl{display:grid;gap:14px}.hl .card{padding:18px;font-weight:500}.hl b{color:var(--ac2);font-family:Poppins}
+.tl{position:relative;margin-left:14px;padding-left:34px;border-left:2px solid var(--bd)}
+.tl .it{position:relative;margin-bottom:22px}
+.tl .it::before{content:"";position:absolute;left:-43px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 5px var(--bg),0 0 14px var(--ac)}
+.alt .tl .it::before{box-shadow:0 0 0 5px var(--bg2),0 0 14px var(--ac)}
+.yr{color:var(--ac2);font-size:.82rem}.it h3{font-size:1.1rem;margin:6px 0 4px}.it p{margin:0;color:var(--tx2);font-size:.95rem}
+.sk h3{font-size:1rem;margin-bottom:14px;color:var(--ac2)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tg{padding:5px 12px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);font-size:.8rem;transition:.25s}.tg:hover{border-color:var(--ac2);box-shadow:0 0 14px rgba(6,182,212,.35)}
+.pj{padding:0;overflow:hidden}
+.pv{height:190px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(59,130,246,.25),rgba(6,182,212,.15));position:relative;overflow:hidden}
+.pv svg{width:70%;height:80%}.pj:hover .pv svg{transform:scale(1.05)}.pv svg{transition:transform .4s}
+.pb{padding:24px}.pb h3{font-size:1.2rem;margin:6px 0 10px}.pb p{color:var(--tx2);margin:0 0 12px}
+.pb ul{margin:0 0 16px;padding-left:18px;color:var(--tx2);font-size:.9rem}
+.cert .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;font:700 1rem Poppins;margin-bottom:14px}
+.cert h3{font-size:1.02rem}.cert p{color:var(--tx2);margin:4px 0 12px;font-size:.9rem}
+.cert .v{font-size:.8rem;color:var(--tx2)}
+.gh{text-align:center}.gh svg{width:60px;height:60px;animation:fl 4s ease-in-out infinite;color:var(--ac2)}
+.gh p{color:var(--tx2);margin:8px auto 22px;max-width:480px}
+.ct{display:grid;grid-template-columns:1fr 1.2fr;gap:36px}
+.cl{display:grid;gap:14px;align-content:start}.cl a,.cl div{display:block;color:var(--tx2)}.cl b{display:block;color:var(--tx);font-size:.85rem}.cl a:hover{color:var(--ac2)}
+form{display:grid;gap:14px}
+label{font-size:.85rem;color:var(--tx2);display:grid;gap:6px}
+input,textarea{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:12px 14px;font:inherit;min-height:44px}
+input:focus,textarea:focus{outline:2px solid var(--ac);border-color:transparent}
+textarea{min-height:130px;resize:vertical}
+.er{color:#F87171;font-size:.78rem;min-height:1em}
+#fs{font-size:.88rem;color:var(--tx2)}
+footer{border-top:1px solid var(--bd);padding:28px 0;text-align:center;color:var(--tx2);font-size:.88rem}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#top.sh2{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}.rv.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--ac2);outline-offset:3px}
+@media(max-width:1100px){
+#burger{display:inline-flex}
+.links{position:fixed;top:calc(64px + env(safe-area-inset-top,0px));left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg2);border-bottom:1px solid var(--bd);padding:10px 20px 18px;display:none}
+.links.open{display:flex}.links a.l{padding:12px 0;font-size:1rem}
+.hg,.about,.ct{grid-template-columns:1fr}.pf{order:-1;margin-bottom:34px}
+}
+@media(max-width:480px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}.pf{width:64vw}.chip{font-size:.7rem;padding:4px 8px}.hero{padding-top:98px}.tl{padding-left:22px}.tl .it::before{left:-31px}.links.open{max-height:calc(100dvh - 64px);overflow:auto}.cl a{overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="hd"><div class="wrap"><nav aria-label="Primary">
+<a href="#home" class="logo">PK<span>.dev</span></a>
+<div class="links" id="lk">
+<a class="l" href="#home">Home</a><a class="l" href="#about">About</a><a class="l" href="#education">Education</a><a class="l" href="#experience">Experience</a><a class="l" href="#skills">Skills</a><a class="l" href="#projects">Projects</a><a class="l" href="#certs">Certifications</a><a class="l" href="#achievements">Achievements</a><a class="l" href="#contact">Contact</a>
+<a class="btn p" id="resume" style="padding:8px 16px;min-height:38px">Resume</a>
+<button class="btn ib" id="theme" aria-label="Toggle theme">◐</button>
+</div>
+<button class="btn ib" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hg">
+<div>
+<div class="hi mono rv">Hello, I’m</div>
+<h1 class="rv" style="--d:.1s">Paturi Praveen <span class="grad">Kumar</span></h1>
+<div class="role rv" style="--d:.2s">Aspiring Software Developer | B.Tech in Information Technology</div>
+<div class="type mono rv" style="--d:.25s" id="ty" aria-live="off"></div>
+<p class="tag rv" style="--d:.3s">“Building reliable backends, efficient APIs, and meaningful software solutions.”</p>
+<div class="row rv" style="--d:.4s">
+<a class="btn p" href="#projects">Explore My Projects →</a><a class="btn" href="#contact">Contact Me</a>
+<a class="btn ib" href="https://github.com/praveen4926" target="_blank" rel="noopener" aria-label="GitHub profile"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a><a class="btn ib" href="https://www.linkedin.com/in/praveen-kumar-paturi-4730733b7/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><strong>in</strong></a>
+</div>
+<div class="loc rv" style="--d:.5s">Backend Development | Java Full Stack Development</div>
+</div>
+<div class="pf rv" style="--d:.3s"><img src="public/images/profile.svg" alt="PK initials — profile image placeholder" width="520" height="520" decoding="async">
+<span class="chip mono" style="top:6%;left:-14%">Java</span><span class="chip mono" style="top:30%;right:-16%;animation-delay:-2s">Spring Boot</span><span class="chip mono" style="bottom:12%;left:-18%;animation-delay:-3s">Python</span><span class="chip mono" style="bottom:2%;right:-6%;animation-delay:-1s">MySQL</span></div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap">
+<h2 class="sh rv">About Me</h2>
+<div class="about">
+<div class="rv">
+<p>I am a B.Tech Information Technology student at Usha Rama College of Engineering and Technology with hands-on experience in Java, Python, Spring Boot, REST APIs, and SQL.</p>
+<p>My interests lie in backend development, database management, and software engineering. Through virtual internships and academic projects, I have developed practical experience in building applications, implementing CRUD operations, working with databases, and exploring full stack development.</p>
+<p>I also possess foundational knowledge of cloud computing, artificial intelligence, machine learning, and data engineering. I enjoy learning new technologies, solving technical challenges, and collaborating with others.</p>
+<p>I am currently seeking an entry-level software development opportunity where I can apply my technical knowledge, contribute to meaningful projects, and continue growing as a software developer.</p>
+</div>
+<div class="hl" id="hl"></div>
+</div></div></section>
+
+<section id="education"><div class="wrap">
+<h2 class="sh rv">Education</h2><p class="sub rv">My academic journey so far.</p>
+<div class="tl" id="edu"></div>
+</div></section>
+
+<section id="experience" class="alt"><div class="wrap"><h2 class="sh rv">Internship Experience</h2><p class="sub rv">Practical experience and professional learning.</p><div class="tl" id="exp"></div></div></section>
+<section id="skills"><div class="wrap">
+<h2 class="sh rv">Technical Skills</h2><p class="sub rv">Tools and technologies I work with, grouped by area.</p>
+<div class="grid g3" id="sk"></div>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+<h2 class="sh rv">Featured Projects</h2><p class="sub rv">Two technical projects I have built.</p>
+<div class="grid g2" id="pj"></div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+<h2 class="sh rv">Certifications &amp; Professional Training</h2><p class="sub rv">Verification links will be added once available.</p>
+<div class="grid g3" id="ce"></div>
+
+</div></section>
+
+<section id="achievements" class="alt"><div class="wrap"><h2 class="sh rv">Achievements &amp; Activities</h2><p class="sub rv">Learning beyond the classroom.</p><div class="grid g3" id="ach"></div></div></section>
+<section id="github"><div class="wrap gh">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+<h2 class="sh rv" style="margin-top:14px">Explore My Code</h2>
+<p class="rv">Check out my projects, development work and coding journey.</p>
+<a class="btn p rv" href="https://github.com/praveen4926" target="_blank" rel="noopener">Visit github.com/praveen4926</a>
+<div class="grid g3" id="repos" style="margin-top:28px"></div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap">
+<h2 class="sh rv">Let’s Connect</h2>
+<p class="sub rv">I&#x27;m currently seeking entry-level software development opportunities and am interested in connecting with recruiters, developers, and technology professionals. Feel free to reach out regarding career opportunities, technical collaborations, or professional networking.</p>
+<div class="ct">
+<div class="cl rv">
+<a href="mailto:pathuripraveen50@gmail.com"><b>Email</b>pathuripraveen50@gmail.com</a>
+<a href="tel:+919032325926"><b>Phone</b>+91 9032325926</a>
+<div><b>Education</b>Usha Rama College of Engineering and Technology</div>
+<a href="https://github.com/praveen4926" target="_blank" rel="noopener"><b>GitHub</b>github.com/praveen4926</a>
+<a href="https://www.linkedin.com/in/praveen-kumar-paturi-4730733b7/" target="_blank" rel="noopener"><b>LinkedIn</b>Praveen Kumar Paturi</a>
+</div>
+<form class="card rv" id="cf" novalidate>
+<label>Full Name<input name="name" autocomplete="name" required><span class="er"></span></label>
+<label>Email Address<input name="email" type="email" autocomplete="email" required><span class="er"></span></label>
+<label>Subject<input name="subject" required><span class="er"></span></label>
+<label>Message<textarea name="message" required></textarea><span class="er"></span></label>
+<button class="btn p" type="submit">Send Message</button>
+<div id="fs" role="status"></div>
+</form>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Paturi Praveen Kumar. All rights reserved.</div></footer>
+<a href="#home" class="btn ib p" id="top" aria-label="Back to top">↑</a>
+
+<script>
+// ===== CONFIG: edit here. Leave a link as "" until it exists; the button then shows as unavailable. =====
+const CONFIG={
+ resumeUrl:"",            // e.g. "resume.pdf" once you host it
+ formEndpoint:"",         // e.g. a Formspree URL. If empty, the form opens your email app instead.
+ email:"pathuripraveen50@gmail.com",
+ repos:[]                 // [{name,desc,url}] real repositories only
+};
+const DATA={
+  "highlights": [
+    [
+      "2",
+      "Internships"
+    ],
+    [
+      "2",
+      "Technical Projects"
+    ],
+    [
+      "4",
+      "Certification & Training Entries"
+    ],
+    [
+      "2027",
+      "Expected Graduation"
+    ]
+  ],
+  "education": [
+    [
+      "2023–2027",
+      "B.Tech – Information Technology",
+      "Usha Rama College of Engineering and Technology · 68% (Current) · Developing knowledge of software engineering, programming, data structures, database management, and information technology fundamentals."
+    ],
+    [
+      "Completed",
+      "Intermediate – Class XII",
+      "Navapraharsha College · 85%"
+    ],
+    [
+      "Completed",
+      "SSC – Class X",
+      "FR. Bianchi EM High School · 78%"
+    ]
+  ],
+  "skills": {
+    "Programming Languages": [
+      "Java",
+      "Python"
+    ],
+    "Web Technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "Frameworks": [
+      "Spring Boot",
+      "Spring",
+      "Hibernate",
+      "Flask"
+    ],
+    "Databases": [
+      "MySQL",
+      "SQLite",
+      "SQL"
+    ],
+    "Computer Science Fundamentals": [
+      "Data Structures and Algorithms",
+      "Object-Oriented Programming",
+      "Database Management Systems",
+      "Operating Systems",
+      "REST APIs",
+      "CRUD Operations"
+    ],
+    "Development Tools": [
+      "Git",
+      "GitHub",
+      "Visual Studio Code",
+      "MS Office"
+    ],
+    "Foundational Knowledge": [
+      "Cloud Computing",
+      "Data Engineering",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "Soft Skills": [
+      "Communication",
+      "Teamwork",
+      "Problem Solving"
+    ]
+  },
+  "projects": [
+    {
+      "n": "01",
+      "t": "APIWatch – API Monitoring Dashboard",
+      "d": "APIWatch is an API monitoring dashboard developed to track API health, status, and response time. The application uses Flask for backend functionality and SQLite for data storage, providing a centralized approach to monitoring key API indicators.",
+      "f": [
+        "API health monitoring",
+        "API status tracking",
+        "Response time monitoring",
+        "Flask-based backend functionality",
+        "SQLite database integration",
+        "Centralized dashboard interface"
+      ],
+      "s": [
+        "Python",
+        "Flask",
+        "SQLite"
+      ],
+      "demo": "",
+      "repo": "",
+      "ill": "apiwatch",
+      "outcome": "Developed a functional dashboard for monitoring three important API indicators while applying backend development and database management concepts.",
+      "note": "Concept preview — not an actual screenshot"
+    },
+    {
+      "n": "02",
+      "t": "Student Result Management System",
+      "d": "A Python-based application designed to manage student records and calculate academic grades. The system uses file handling to support persistent storage and retrieval of student information.",
+      "f": [
+        "Student record management",
+        "Academic grade calculation",
+        "File-based data storage",
+        "Retrieval of saved student records",
+        "Python-based application logic"
+      ],
+      "s": [
+        "Python",
+        "File Handling"
+      ],
+      "demo": "",
+      "repo": "",
+      "ill": "student-results",
+      "outcome": "Implemented a student result management application while strengthening Python programming and persistent data handling skills.",
+      "note": "Illustration only — the application has no graphical interface shown here"
+    }
+  ],
+  "certs": [
+    [
+      "DB",
+      "Databricks Fundamentals Certification",
+      "Databricks",
+      "Credential · Data Engineering Fundamentals",
+      []
+    ],
+    [
+      "SF",
+      "Snowflake Hands-On Essentials – Data Warehousing Workshop",
+      "Snowflake",
+      "Credential · Data Warehousing",
+      []
+    ],
+    [
+      "AWS",
+      "AWS Cloud Practitioner Essentials",
+      "Amazon Web Services",
+      "Training · Cloud Computing Fundamentals",
+      []
+    ],
+    [
+      "MS",
+      "Three Microsoft Learn training modules",
+      "Microsoft Learn",
+      "Training · Data Analytics and Database Technologies",
+      [
+        "Microsoft Fabric semantic models",
+        "SQL programmability",
+        "Database objects"
+      ]
+    ]
+  ],
+  "experience": [
+    {
+      "role": "Java Full Stack Developer Intern",
+      "organization": "Virtual Internship",
+      "duration": "October 2025 – December 2025",
+      "length": "3 Months",
+      "points": [
+        "Applied Java, object-oriented programming, Collections, and exception handling concepts.",
+        "Gained hands-on experience with Spring Boot, Hibernate, REST APIs, and database connectivity.",
+        "Practiced CRUD operations and frontend development.",
+        "Worked with application validation and debugging.",
+        "Practiced Git and GitHub development workflows."
+      ],
+      "tech": [
+        "Java",
+        "Spring Boot",
+        "Hibernate",
+        "REST APIs",
+        "CRUD",
+        "Git",
+        "GitHub"
+      ]
+    },
+    {
+      "role": "AI/ML Virtual Intern",
+      "organization": "AICTE EduSkills",
+      "duration": "April 2025 – June 2025",
+      "length": "3 Months",
+      "points": [
+        "Completed structured training in Artificial Intelligence and Machine Learning.",
+        "Used Python-based tools to explore machine learning workflows.",
+        "Explored data-driven problem-solving approaches.",
+        "Developed foundational understanding of AI and ML concepts."
+      ],
+      "tech": [
+        "Python",
+        "Artificial Intelligence",
+        "Machine Learning"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "icon": "trophy",
+      "title": "Poster Presentation Award",
+      "text": "Received an award for excellence in a college-level Poster Presentation competition."
+    },
+    {
+      "icon": "code",
+      "title": "Hackathon Participation",
+      "text": "Participated in hackathons, exploring technical challenges and collaborative problem-solving."
+    },
+    {
+      "icon": "presentation",
+      "title": "Coding Tests",
+      "text": "Participated in coding tests to develop and apply programming and problem-solving skills."
+    }
+  ],
+  "roles": [
+    "Aspiring Software Developer",
+    "Backend Development Enthusiast",
+    "Java Full Stack Developer Intern",
+    "Python Developer",
+    "Information Technology Student"
+  ]
+};
+const $=(s,r=document)=>r.querySelector(s),E=(h)=>{const t=document.createElement("template");t.innerHTML=h.trim();return t.content.firstChild};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ill={
+ apiwatch:'<svg viewBox="0 0 220 130" aria-hidden="true"><rect x="8" y="8" width="204" height="114" rx="10" fill="none" stroke="currentColor" opacity=".4"/><rect x="20" y="22" width="60" height="28" rx="6" fill="#3B82F6" opacity=".8"/><rect x="90" y="22" width="60" height="28" rx="6" fill="#06B6D4" opacity=".7"/><rect x="160" y="22" width="40" height="28" rx="6" fill="#3B82F6" opacity=".5"/><rect x="20" y="62" width="12" height="46" fill="#06B6D4"/><rect x="40" y="76" width="12" height="32" fill="#3B82F6"/><rect x="60" y="68" width="12" height="40" fill="#06B6D4"/><path d="M95 100l25-22 22 12 40-34" fill="none" stroke="#3B82F6" stroke-width="3"/></svg>',
+ 'student-results':'<svg viewBox="0 0 220 130" aria-hidden="true"><rect x="21" y="10" width="178" height="110" rx="10" fill="none" stroke="currentColor" opacity=".6"/><rect x="32" y="21" width="156" height="22" rx="4" fill="#3B82F6"/><g fill="#06B6D4"><rect x="32" y="54" width="82" height="9" rx="3"/><rect x="32" y="75" width="82" height="9" rx="3"/><rect x="32" y="96" width="82" height="9" rx="3"/></g><g fill="#3B82F6"><rect x="145" y="54" width="40" height="9" rx="3"/><rect x="145" y="75" width="40" height="9" rx="3"/><rect x="145" y="96" width="40" height="9" rx="3"/></g></svg>'};
+const linkBtn=(url,label,cls)=>url?`<a class="btn ${cls}" href="${esc(url)}" target="_blank" rel="noopener">${label}</a>`:`<span class="btn ${cls}" aria-disabled="true" title="Link not provided">${label} (unavailable)</span>`;
+
+$("#hl").append(...DATA.highlights.map((h,i)=>E(`<div class="card rv" style="--d:${i*.08}s"><b>${esc(h[0])}</b> ${esc(h[1])}</div>`)));
+$("#edu").append(...DATA.education.map((e,i)=>E(`<div class="it rv" style="--d:${i*.12}s"><div class="card"><span class="yr mono">${esc(e[0])}</span><h3>🎓 ${esc(e[1])}</h3><p>${esc(e[2])}</p></div></div>`)));
+$("#sk").append(...Object.entries(DATA.skills).map(([k,v],i)=>E(`<div class="card sk rv" style="--d:${i*.07}s"><h3 class="mono">${esc(k)}</h3><div class="tags">${v.map(x=>`<span class="tg">${esc(x)}</span>`).join("")}</div></div>`)));
+$("#pj").append(...DATA.projects.map((p,i)=>E(`<article class="card pj rv" style="--d:${i*.12}s"><div class="pv">${ill[p.ill]}</div><div class="pb"><span class="yr mono">PROJECT ${p.n}</span><p class="mono" style="font-size:.75rem">${esc(p.note)}</p><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p><strong>Outcome:</strong> ${esc(p.outcome)}</p><div class="tags" style="margin-bottom:18px">${p.s.map(x=>`<span class="tg mono">${esc(x)}</span>`).join("")}</div><div class="row">${linkBtn(p.demo,"View Project","p")}${linkBtn(p.repo,"GitHub","")}</div></div></article>`)));
+$("#ce").append(...DATA.certs.map((c,i)=>E(`<div class="card cert rv" style="--d:${i*.1}s"><div class="ic">${esc(c[0])}</div><h3>${esc(c[1])}</h3><p>Provider: ${esc(c[2])}</p><p>${esc(c[3])}</p>${c[4].length?`<ul>${c[4].map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}<span class="v mono">Verification link: to be added</span></div>`)));
+$("#exp").append(...DATA.experience.map((x,i)=>E(`<div class="it rv"><div class="card"><span class="yr mono">${esc(x.duration)} · ${esc(x.length)}</span><h3>${esc(x.role)}</h3><p>${esc(x.organization)}</p><ul>${x.points.map(t=>`<li>${esc(t)}</li>`).join("")}</ul><div class="tags">${x.tech.map(t=>`<span class="tg">${esc(t)}</span>`).join("")}</div></div></div>`)));
+$("#ach").append(...DATA.achievements.map(x=>E(`<div class="card rv"><h3>${esc(x.title)}</h3><p style="color:var(--tx2)">${esc(x.text)}</p></div>`)));
+if(CONFIG.repos.length)$("#repos").append(...CONFIG.repos.map(r=>E(`<a class="card" href="${esc(r.url)}" target="_blank" rel="noopener"><h3 style="font-size:1rem">${esc(r.name)}</h3><p style="color:var(--tx2);margin:6px 0 0;font-size:.9rem">${esc(r.desc)}</p></a>`)));
+$("#yr").textContent=new Date().getFullYear();
+
+// resume
+const rs=$("#resume");
+if(CONFIG.resumeUrl){rs.href=CONFIG.resumeUrl;rs.removeAttribute("aria-disabled");rs.setAttribute("download","")}else{rs.setAttribute("aria-disabled","true");rs.title="Resume PDF not included";rs.setAttribute("tabindex","-1");rs.addEventListener("click",e=>e.preventDefault())}
+
+// theme
+const root=document.documentElement;let th="dark";
+try{th=localStorage.getItem("theme")||"dark"}catch(e){}
+root.dataset.theme=th;
+$("#theme").onclick=()=>{th=th==="dark"?"light":"dark";root.dataset.theme=th;try{localStorage.setItem("theme",th)}catch(e){}};
+
+// menu
+const lk=$("#lk"),bg=$("#burger");
+bg.onclick=()=>{const o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
+lk.addEventListener("click",e=>{if(e.target.closest("a")){lk.classList.remove("open");bg.setAttribute("aria-expanded","false")}});
+
+// scroll effects
+const hd=$("#hd"),pr=$("#prog"),tp=$("#top");
+const onS=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle("sc",y>20);pr.style.width=(h>0?y/h*100:0)+"%";tp.classList.toggle("sh2",y>600)};
+addEventListener("scroll",onS,{passive:true});onS();
+const secs=[...document.querySelectorAll("main section")],nl=[...document.querySelectorAll("a.l")];
+const navObserver=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id==="github"?"achievements":e.target.id;nl.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-45% 0px -50% 0px"});secs.forEach(s=>navObserver.observe(s));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(n=>io.observe(n));
+
+// typing
+const words=DATA.roles,ty=$("#ty");
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){ty.textContent=words.join(" · ")}
+else{let w=0,c=0,del=false;(function tick(){const s=words[w];ty.firstChild&&0;ty.textContent=s.slice(0,c);if(!del&&c<s.length)c++;else if(!del){del=true;return setTimeout(tick,1400)}else if(c>0)c--;else{del=false;w=(w+1)%words.length}setTimeout(tick,del?40:85)})()}
+
+// form
+const f=$("#cf"),fs=$("#fs");
+f.addEventListener("submit",async e=>{
+ e.preventDefault();fs.textContent="";let ok=true;
+ const rules={name:v=>v.trim().length>=2||"Please enter your full name.",email:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)||"Enter a valid email address.",subject:v=>v.trim().length>=3||"Please add a subject.",message:v=>v.trim().length>=10||"Message should be at least 10 characters."};
+ for(const k in rules){const el=f.elements[k],r=rules[k](el.value);el.setAttribute("aria-invalid",r!==true);el.nextElementSibling.textContent=r===true?"":r;if(r!==true)ok=false}
+ if(!ok)return;
+ const d=Object.fromEntries(new FormData(f));
+ if(CONFIG.formEndpoint){
+  try{const r=await fetch(CONFIG.formEndpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)});
+   if(!r.ok)throw 0;fs.textContent="Message sent. Thank you!";f.reset()}catch(x){fs.textContent="Could not send the message. Please email me directly."}
+ }else{
+  location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent(d.subject)}&body=${encodeURIComponent(d.message+"\n\n— "+d.name+" ("+d.email+")")}`;
+  fs.textContent="Opening your email app to send this message. No message is sent from this page itself.";
+ }
+});
+</script>
+</body>
+</html>
